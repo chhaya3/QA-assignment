@@ -4,7 +4,7 @@
 
 | Part | What | Where |
 |---|---|---|
-| 1 | Test plan and 31 manual test cases | `TestPlan.md`, `TestCases.xlsx` |
+| 1 | Test plan and 31 manual test cases | `TestPlan.docx`, `TestCases.xlsx` |
 | 2 | 5 bug reports | [Issues](https://github.com/chhaya3/QA-assignment/issues), [Project board](https://github.com/chhaya3/QA-assignment/projects), text in `bug_reports.md` |
 | 3 | UI automation (Playwright) | `tests/*.spec.js` |
 | 4 | API tests for https://reqres.in (Playwright) | `tests/api/reqres.spec.js` |
